@@ -1,0 +1,33 @@
+2026-12-31 17:12:35 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:12:36 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:33:17 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:33:18 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:33:19 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:36:30 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:36:30 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:36:31 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:40:16 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:40:17 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:40:18 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:41:57 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:41:58 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:41:59 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:42:07 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:42:07 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:42:08 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:42:33 [INFO] Programa aberto - versao 2026.12.31.17.24
+2026-12-31 17:43:16 [ERRO] Porta 554 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: rtsp://admin:***@192.168.100.49:554/11
+2026-12-31 17:43:17 [ERRO] Porta 554 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: rtsp://admin:***@192.168.100.49:554/live/ch00_0
+2026-12-31 17:43:17 [ERRO] Nenhuma URL funcionou para o IP 192.168.100.49. Veja logs/erros.log.
+2026-12-31 17:43:56 [ERRO] Tempo esgotado (6s) ao testar: rtsp://admin:***@192.168.100.19:554/11
+2026-12-31 17:44:02 [ERRO] Tempo esgotado (6s) ao testar: rtsp://admin:***@192.168.100.19:554/live/ch00_0
+2026-12-31 17:44:02 [ERRO] Nenhuma URL funcionou para o IP 192.168.100.19. Veja logs/erros.log.
+2026-12-31 17:44:58 [ERRO] Tempo esgotado (6s) ao testar: rtsp://admin:***@192.168.100.19:554/11
+2026-12-31 17:45:04 [ERRO] Tempo esgotado (6s) ao testar: rtsp://admin:***@192.168.100.19:554/live/ch00_0
+2026-12-31 17:45:04 [ERRO] Nenhuma URL funcionou para o IP 192.168.100.19. Veja logs/erros.log.
+2026-12-31 17:46:33 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:46:33 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:46:34 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11
+2026-12-31 17:46:52 [ERRO] Porta 554 fechada em 192.0.2.1. A camera nao responde nessa porta. URL: rtsp://admin:***@192.0.2.1:554/11
+2026-12-31 17:46:52 [ERRO] Porta 80 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: http://192.168.100.49:80/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:46:53 [ERRO] Tempo esgotado (1s) ao testar: rtsp://admin:***@192.168.100.23:554/11

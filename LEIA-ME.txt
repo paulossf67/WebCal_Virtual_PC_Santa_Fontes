@@ -1,0 +1,165 @@
+WEBCAL_VIRTUAL_PC_SANTA_FONTES - versao 2026.12.31.17.24
+========================================
+
+O QUE O PROGRAMA FAZ
+--------------------
+Ele le a sua camera SEISA Wi-Fi pela rede e entrega o video como
+webcam virtual. Ai o Zoom, o Teams e o Meet enxergam a camera como
+se fosse uma webcam ligada no PC.
+
+O Zoom nao aceita a camera da rede direto. Por isso o programa
+precisa estar no meio, mandando o video para a webcam virtual.
+
+AVISO IMPORTANTE
+----------------
+Se a sua camera so funciona pelo aplicativo do celular, sem RTSP,
+sem ONVIF e sem MJPEG, nenhum programa no PC consegue abrir ela.
+Nesse caso o programa vai testar todas as URLs e nenhuma vai
+funcionar. Isso nao e defeito do programa: a camera nao libera
+o video para fora do aplicativo.
+
+PRE-REQUISITOS
+--------------
+1. OBS Studio instalado no PC. Abra o OBS uma vez e ligue a Camera
+   Virtual dele. Sem o driver da Camera Virtual do OBS, a webcam
+   virtual nao aparece no Zoom. O programa avisa se o driver
+   estiver faltando.
+2. Camera e PC na mesma rede Wi-Fi 2.4 GHz. A SEISA nao usa a
+   rede 5 GHz.
+3. Python 3.11 ou 3.12 no PC, para rodar o programa ou gerar o exe.
+
+PASSO A PASSO
+-------------
+1. Ache o IP da camera. Veja no aplicativo do celular ou no
+   roteador. Exemplo: 192.168.1.10
+2. Abra o WebCal_Virtual_PC_Santa_Fontes.
+3. Digite o IP, o usuario e a senha da camera.
+   O usuario de fabrica costuma ser admin. Use a senha que voce
+   criou no aplicativo da camera.
+4. Escolha o preset. Se voce nao sabe o modelo, comece por
+   "SEISA JK-H616WS". Se nao funcionar, tente "SEISA JK-C7823W"
+   e depois "SEISA RTSP generico".
+5. Clique em "Testar conexao". O programa testa as URLs uma por
+   uma e mostra qual funcionou.
+6. Clique em "Iniciar previa". O video aparece na tela.
+7. Clique em "Ligar webcam virtual".
+8. No Zoom, va em Video e escolha a webcam virtual (OBS Virtual
+   Camera). No Teams e no Meet e o mesmo caminho: trocar a camera
+   para a webcam virtual.
+
+PESQUISAR CAMERAS NA REDE
+--------------------------
+1. Clique em "Pesquisar cameras na rede".
+2. Espere a busca. Ela leva 1 a 2 minutos na rede inteira.
+   A barra de progresso mostra em qual IP ela esta.
+3. Quando a lista aparecer, clique duas vezes na camera que
+   voce quer. O programa preenche o IP sozinho e sugere o
+   preset SEISA JK-H616WS quando a camera parece SEISA.
+4. Depois clique em "Testar conexao" e siga o passo a passo
+   acima.
+5. Para parar no meio, clique em "Cancelar". A barra volta
+   a 0 e aparece "Cancelado".
+
+AVISOS DA BUSCA
+---------------
+1. A busca so acha cameras na rede onde o PC esta. Se a camera
+   esta em outra rede, ela nao aparece. Exemplo: o PC esta em
+   192.168.100.x e a camera em 192.168.0.x. Nesse caso, ligue
+   o PC na mesma rede da camera e pesquise de novo.
+2. Aparecer na lista nao garante que a camera abre. Ainda
+   precisa clicar em "Testar conexao".
+3. Camera so de aplicativo nao abre no PC, mesmo que apareca
+   na lista. Veja o aviso no comeco deste arquivo.
+
+O QUE A VERSAO 17.24 CORRIGE (DEFEITO DA 16.53)
+------------------------------------------------
+Na versao 16.53, os botoes "Testar conexao" e "Iniciar previa"
+quebravam quando nenhuma URL funcionava. Em vez de mostrar o
+aviso "Nenhuma URL funcionou", o programa mostrava no terminal
+"UnboundLocalError: cannot access local variable 'erro'".
+Era um erro do programa, nao seu. A versao 17.24 corrige: agora
+o aviso aparece na tela e o erro vai para logs/erros.log.
+
+A versao 17.24 tambem encurta o aviso do ffmpeg no terminal
+("Stream timeout triggered after 30101 ms"): o OpenCV agora
+desiste em cerca de 5 segundos por tentativa, em vez de 30.
+
+A CAMERA CERTA NA BUSCA
+------------------------
+Na sua foto, a busca achou 6 cameras. A SEISA provavel e a
+192.168.100.23, com as portas 80, 554 e 34567 abertas. Teste
+ela PRIMEIRO, com o preset SEISA JK-H616WS.
+
+Na foto, voce tinha testado a 192.168.100.24, com as portas
+80 e 554 (ONVIF), e nenhuma URL funcionou nela. Teste a .24
+DEPOIS da .23, e se o preset JK-H616WS nao abrir nela, tente
+o preset "SEISA RTSP generico".
+
+A 192.168.100.49, que voce tinha escolhido antes, so tem a porta
+8080 aberta. Ela pode ser outro aparelho, nao a SEISA. Teste
+ela so depois, e o programa agora usa a porta HTTP 8080 para
+ela, em vez de tentar a porta 80, que esta fechada nela.
+
+ARQUIVO DE LOG DE ERROS
+-----------------------
+Quando der erro, o programa grava tudo em dois arquivos, na
+pasta logs/, dentro da pasta do programa:
+
+- logs/erros.log: so os erros. E o arquivo de log de erros.
+- logs/registro.log: tudo que acontece, erros e informacao.
+
+A senha NUNCA aparece nesses arquivos. No lugar dela aparece
+***. Exemplo: rtsp://admin:***@192.168.100.23:554/11
+
+Para ver os arquivos sem sair do programa, clique nos botoes
+"Ver registro" e "Ver erros", no fim da janela. Eles abrem o
+arquivo no Bloco de Notas.
+
+Quando der erro e voce for me mandar, mande o arquivo
+logs/erros.log ou uma foto dele. Ele diz qual URL falhou, qual
+porta estava fechada e quanto tempo o teste levou.
+
+COMO TESTAR A URL NO VLC ANTES
+------------------------------
+1. Abra o VLC.
+2. Menu Midia, depois "Abrir fluxo de rede".
+3. Cole a URL que o programa mostrou como funcionando.
+   Exemplo: rtsp://admin:senha123@192.168.1.10:554/11
+4. Se o VLC mostrar o video, a URL esta certa.
+   Se o VLC nao mostrar, a URL nao e a da sua camera.
+
+O QUE FAZER SE NENHUMA URL FUNCIONAR
+-------------------------------------
+1. Confira se o IP esta certo e se o PC esta na mesma rede 2.4 GHz.
+2. Confira usuario e senha. Senha errada derruba a conexao.
+3. Baixe o ONVIF Device Manager no PC. Ele acha cameras ONVIF
+   na rede e mostra a URL RTSP certa na tela "Live video".
+4. Veja no aplicativo da camera se tem alguma opcao com o nome
+   RTSP ou ONVIF para ligar.
+5. Se a camera so funciona pelo aplicativo, ela nao abre no PC.
+   Veja o aviso no comeco deste arquivo.
+
+NAO COMPARTILHE O ARQUIVO config.json
+--------------------------------------
+O programa salva as suas configuracoes no arquivo config.json,
+na mesma pasta do programa. Esse arquivo tem a senha da camera.
+Nao mande ele para ninguem e nao suba ele em lugar publico.
+
+COMO GERAR O EXE NO PC
+----------------------
+1. Instale o Python 3.11 ou 3.12 e marque "Add python.exe to PATH".
+2. Instale o OBS Studio e abra ele uma vez.
+3. Abra o Prompt de Comando na pasta do programa.
+4. Rode: gerar_exe.bat
+5. O bat instala as bibliotecas, roda os testes e compila o exe.
+   Se um teste falhar, o bat para e mostra o erro.
+6. O exe fica em: dist\WebCal_Virtual_PC_Santa_Fontes\WebCal_Virtual_PC_Santa_Fontes.exe
+   Ele tem que ter dezenas de MB. Se ficar pequeno, deu falta
+   de biblioteca no pacote.
+7. Para o instalador, compile o WebCal_Virtual_PC_Santa_Fontes.iss no Inno Setup 6.
+   O instalador sai na pasta instalador\.
+
+PARA USAR NO NOTEBOOK TAMBEM
+----------------------------
+Instale o OBS Studio e o programa no notebook, do mesmo jeito.
+A camera precisa estar na mesma rede Wi-Fi que o notebook.

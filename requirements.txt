@@ -1,0 +1,8 @@
+# requirements.txt - WebCal_Virtual_PC_Santa_Fontes 2026.12.31.17.24
+# Versoes NAO fixadas de proposito: versao fixada pode nao existir
+# para o Python do PC ou quebrar no Windows. O gerar_exe.bat confere
+# se cada modulo importa antes de compilar.
+opencv-python
+numpy
+Pillow
+pyvirtualcam

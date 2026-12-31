@@ -1,0 +1,12 @@
+{
+  "ip": "192.168.100.49",
+  "porta": "554",
+  "porta_http": 8080,
+  "usuario": "admin",
+  "senha": "Pf670421",
+  "preset": "seisa_h616ws",
+  "url_manual": "",
+  "resolucao": "1280x720",
+  "fps": "30",
+  "espelhar": false
+}

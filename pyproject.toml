@@ -1,0 +1,32 @@
+# pyproject.toml - Ajustes dos verificadores de codigo (VS Code).
+# Desliga avisos de estilo e falsos alarmes. Nao muda o programa.
+
+[tool.ruff.lint]
+ignore = [
+    "BLE001",  # except Exception: de proposito, o programa nao deve fechar
+    "S110",    # try/except/pass
+    "UP031",   # formatacao com %
+]
+
+[tool.pylint.main]
+# O Pylint nao enxerga o conteudo do cv2 (modulo compilado).
+extension-pkg-allow-list = ["cv2"]
+generated-members = ["cv2.*"]
+
+[tool.pylint."messages control"]
+disable = [
+    "broad-exception-caught",
+    "consider-using-f-string",
+    "consider-using-with",
+    "global-statement",
+    "import-outside-toplevel",
+    "invalid-name",
+    "line-too-long",
+    "missing-function-docstring",
+    "raise-missing-from",
+    "too-many-arguments",
+    "too-many-locals",
+    "too-many-positional-arguments",
+    "too-many-statements",
+    "wrong-import-position",
+]

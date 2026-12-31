@@ -1,0 +1,12 @@
+2026-12-31 17:33:58 [INFO] Programa aberto - versao 2026.12.31.17.24
+2026-12-31 17:33:58 [INFO] Programa aberto - versao 2026.12.31.17.24
+2026-12-31 17:34:49 [ERRO] Tempo esgotado (6s) ao testar: rtsp://admin:***@192.168.100.19:554/11
+2026-12-31 17:34:55 [ERRO] Tempo esgotado (6s) ao testar: rtsp://admin:***@192.168.100.19:554/live/ch00_0
+2026-12-31 17:34:55 [ERRO] Nenhuma URL funcionou para o IP 192.168.100.19. Veja logs/erros.log.
+2026-12-31 17:35:25 [ERRO] Tempo esgotado (6s) ao testar: http://192.168.100.49:8080/videostream.cgi?user=admin&pwd=***
+2026-12-31 17:35:31 [ERRO] Tempo esgotado (6s) ao testar: http://192.168.100.49:8080/videostream.cgi?user=admin&password=***
+2026-12-31 17:35:37 [ERRO] Tempo esgotado (6s) ao testar: http://192.168.100.49:8080/videostream.cgi?usr=admin&pwd=***
+2026-12-31 17:35:43 [ERRO] Tempo esgotado (6s) ao testar: http://admin:***@192.168.100.49:8080/user/videostream.cgi
+2026-12-31 17:35:44 [ERRO] Porta 554 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: rtsp://admin:***@192.168.100.49:554/11
+2026-12-31 17:35:45 [ERRO] Porta 554 fechada em 192.168.100.49. A camera nao responde nessa porta. URL: rtsp://admin:***@192.168.100.49:554/live/ch00_0
+2026-12-31 17:35:45 [ERRO] Nenhuma URL funcionou para o IP 192.168.100.49. Veja logs/erros.log.
